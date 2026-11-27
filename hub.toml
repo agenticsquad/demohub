@@ -1,2 +1,16 @@
 name = "demohub"
 base = "main"
+
+[repos.commoninfra]
+url   = "https://github.com/agenticsquad/commoninfra"
+path  = "repos/commoninfra"
+base  = "main"
+link  = "submodule"
+description = "infraesctructura"
+
+[repos.copilot-session-demo]
+url   = "https://github.com/agenticsquad/copilot-session-demo"
+path  = "repos/copilot-session-demo"
+base  = "main"
+link  = "submodule"
+description = "webapp"

@@ -28,6 +28,8 @@ sesión, cambia `hub.toml` y pasa `bond sync`.
 | REPO | RUTA | BASE | ENLACE | AGENTE | DESCRIPCIÓN |
 | --- | --- | --- | --- | --- | --- |
 | demohub *(el hub)* | `.` | main | - | - | - |
+| commoninfra | `repos/commoninfra` | main | submodule | - | infraesctructura |
+| copilot-session-demo | `repos/copilot-session-demo` | main | submodule | - | webapp |
 
 ### Reglas del hub
 

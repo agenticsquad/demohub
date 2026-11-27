@@ -1,0 +1,6 @@
+[submodule "repos/commoninfra"]
+	path = repos/commoninfra
+	url = https://github.com/agenticsquad/commoninfra
+[submodule "repos/copilot-session-demo"]
+	path = repos/copilot-session-demo
+	url = https://github.com/agenticsquad/copilot-session-demo
